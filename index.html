@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ILLMATIC BEATS</title>
+<meta name="description" content="Premium instrumentals for artists, creators and visionaries. Hip-hop, trap and R&B. Original instrumentals, instant licensing.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@700;800&family=Knewave&display=swap" rel="stylesheet">
+<style>
+:root{--y:#F5E82D;--bg:#0a0a0a;--ln:#2b2b2b;--mu:#a9a9a9}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:#fff;font:400 1rem/1.5 'Barlow',system-ui,sans-serif;padding-bottom:96px;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.07;z-index:99;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--y);outline-offset:3px}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.25rem}
+/* hero */
+.hero{position:relative;min-height:430px}
+.hero::before{content:"";position:absolute;right:0;top:62px;bottom:0;width:62%;background:url(img/hero-art.jpg) right center/cover no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent,#000 40%),linear-gradient(180deg,#000 75%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 40%),linear-gradient(180deg,#000 75%,transparent);mask-composite:intersect}
+.nav{position:relative;z-index:2;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1rem;max-width:1180px;margin:0 auto;padding:.8rem 1.25rem;border-bottom:1px solid rgba(255,255,255,.14)}
+.brand{display:flex;align-items:center;gap:.8rem}
+.brand img{height:54px;mix-blend-mode:lighten}
+.brand b{font-weight:600;letter-spacing:.32em;font-size:1rem}
+.nav nav{display:flex;gap:2rem;font-weight:500;font-size:.95rem}
+.nav nav a:hover{color:var(--y)}
+.pill{justify-self:end;display:inline-flex;align-items:center;gap:.5rem;padding:.55rem 1rem;border:1.5px solid var(--y);border-radius:12px;font-weight:600;font-size:.9rem;background:rgba(0,0,0,.4)}
+.pill svg{color:var(--y)}
+.pill:hover{background:var(--y);color:#000}.pill:hover svg{color:#000}
+.hcopy{position:relative;z-index:1;padding:1.4rem 1.25rem 2.4rem;max-width:1180px;margin:0 auto}
+h1{font:400 clamp(3.6rem,10vw,6.8rem)/.88 'Anton',sans-serif;text-transform:uppercase;background:linear-gradient(180deg,#fff 30%,#bdbdbd);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 2px 0 rgba(0,0,0,.5))}
+.sig{display:inline-block;position:relative;margin:.5rem 0 1rem;font:400 clamp(2.4rem,6.5vw,4.2rem)/1 'Knewave',cursive;color:var(--y);transform:rotate(-3deg);transform-origin:left}
+.sig::after{content:"";position:absolute;left:2%;right:6%;bottom:-.12em;height:.07em;background:var(--y);transform:skewX(-30deg);border-radius:2px}
+.hcopy p{font-size:1.15rem;max-width:34rem}
+.cta{display:flex;gap:1rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.4rem;border:1.5px solid var(--y);border-radius:9px;font-weight:700;font-size:.95rem}
+.btn.y{background:var(--y);color:#000}
+.btn.o{background:rgba(0,0,0,.45)}
+.btn:hover{filter:brightness(1.15)}
+.btn.sm{padding:.4rem 1.4rem;font-size:.8rem;border-radius:6px}
+.side{position:absolute;right:max(1.25rem,calc((100% - 1180px)/2 + 1.25rem));bottom:1.6rem;z-index:1;text-align:right;font-weight:500;font-size:.95rem;line-height:1.35;letter-spacing:.1em;color:#cfcfcf}
+.side::after{content:"";display:block;width:34px;height:2px;background:var(--y);margin:.7rem 0 0 auto}
+/* featured player */
+.feat{display:flex;position:relative;z-index:2;width:calc(100% - 2.5rem);max-width:1180px;margin:0 auto;overflow:hidden;background:linear-gradient(#181818,#101010);border:1px solid #3a3a3a;border-radius:12px}
+.art{position:relative;width:176px;flex:none}
+.art img{display:block;width:100%;height:100%;object-fit:cover}
+.ftag{position:absolute;left:0;bottom:0;padding:.15rem .9rem;background:var(--y);color:#000;font:800 .85rem/1.4 'Barlow Condensed',sans-serif;letter-spacing:.1em}
+.fbody{flex:1;min-width:0;padding:.9rem 1.2rem .9rem 2rem}
+.fbody h3{font:700 1.5rem/1.2 'Barlow',sans-serif}
+.muted{color:var(--mu)}
+.wave{display:flex;align-items:center;gap:2px;height:44px;margin:.3rem 0 .7rem;cursor:pointer}
+.wave i{flex:1;min-width:1px;border-radius:1px;background:#6f6f6f}
+.wave i.p{background:var(--y)}
+.frow{display:flex;align-items:center;gap:1.2rem}
+.ring{display:grid;place-items:center;flex:none;width:48px;height:48px;border:3px solid var(--y);border-radius:50%;color:var(--y);font-size:1.3rem;box-shadow:0 0 14px rgba(245,232,45,.35)}
+.ctl{display:grid;place-items:center;font-size:1.4rem}
+.ctl:hover,.ctl.on{color:var(--y)}.ctl.off{opacity:.45}
+.seek{flex:1;min-width:60px;accent-color:var(--y)}
+.time{color:var(--mu);font-size:.9rem;white-space:nowrap}
+.sep{width:1px;height:28px;background:var(--ln)}
+.lic{padding:.55rem 1.6rem;border:2px solid var(--y);border-radius:10px;color:var(--y);font-weight:600;background:rgba(245,232,45,.06);box-shadow:0 0 14px rgba(245,232,45,.3),inset 0 0 8px rgba(245,232,45,.15)}
+.lic:hover{background:var(--y);color:#000}
+/* collection */
+.col{padding:2rem 0 1rem}
+.chead{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:1rem}
+h2{font:800 clamp(1.8rem,4vw,2.4rem)/1 'Barlow Condensed',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#d9d9d9}
+.filters{display:flex;flex-wrap:wrap;gap:.7rem}
+.filters label,.filters select{height:40px;padding:0 .8rem;background:#111;border:1px solid #444;border-radius:8px;color:#ddd;font:inherit;font-size:.8rem}
+.search{display:flex;align-items:center;gap:.5rem;min-width:210px}
+.search input{width:100%;background:none;border:0;outline:0;color:#fff;font:inherit;font-size:.85rem}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{position:relative;height:190px;overflow:hidden;background:#1a1a1a;border:1px solid #333;border-radius:10px;cursor:pointer}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(transparent 45%,rgba(0,0,0,.88))}
+.card.on{border-color:var(--y)}
+.ci{position:absolute;left:.9rem;bottom:.8rem;z-index:2;line-height:1.3}
+.ci b{display:block;font-size:1.05rem}.ci span{display:block;font-size:.72rem}
+.cp{position:absolute;right:.9rem;bottom:.9rem;z-index:2;display:grid;place-items:center;width:32px;height:32px;border:2px solid var(--y);border-radius:50%;color:var(--y);font-size:.9rem}
+.cb{position:absolute;left:0;right:0;bottom:0;z-index:2;height:3px;background:rgba(255,255,255,.12)}
+.cb u{display:block;height:100%;width:calc(var(--p,0)*100%);background:var(--y)}
+.empty{grid-column:1/-1;color:var(--mu)}
+/* licensing */
+.lsec{display:grid;grid-template-columns:1fr 2.2fr;gap:1.5rem;align-items:center;margin-top:2.2rem;padding:1.6rem 1.4rem;background:#111;border:1px solid var(--ln);border-radius:12px}
+.lsec h2{font-size:2.4rem;color:#e6e6e6}
+.lsec p{margin:.4rem 0 1.2rem}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.plan{display:flex;flex-direction:column;padding:1rem 1.2rem;background:linear-gradient(#242424,#1a1a1a);border:1px solid #3a3a3a;border-radius:8px}
+.plan small{font-size:.88rem;font-weight:600}
+.pr{font-size:1.5rem;font-weight:700;line-height:1.3}
+.plan ul,.pd{flex:1;margin:.3rem 0 .8rem;font-size:.75rem;color:#c8c8c8;list-style:none;padding:0}
+.plan li::before{content:"\2713";margin-right:.5rem}
+.plan .btn{align-self:center}
+/* info strip */
+.strip{display:grid;grid-template-columns:1fr 150px 1fr 1fr;margin-top:2.2rem;border-block:1px solid var(--ln)}
+.strip>div{padding:1.1rem 1.4rem;font-size:.82rem;color:#cfcfcf}
+.strip>div+div{border-left:1px solid var(--ln)}
+.sh{font:800 1.1rem/1.2 'Barlow Condensed',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff}
+.lk{display:inline-flex;align-items:center;gap:.4rem;margin-top:.5rem;color:var(--y);text-decoration:underline}
+.lg{display:grid;place-items:center}.lg img{height:72px;mix-blend-mode:lighten}
+.reveal{margin-top:2rem;padding:1.4rem;background:#111;border:1px solid var(--ln);border-radius:12px;color:#d6d6d6}
+.reveal p+p{margin-top:.8rem}
+details{padding:.7rem 0;border-top:1px solid var(--ln)}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:.4rem;color:#cfcfcf}
+.foot{display:flex;align-items:center;gap:1.4rem;padding:1.3rem 0;font-size:.7rem;color:var(--mu)}
+.fb{letter-spacing:.35em;font-size:.8rem;color:#ddd}
+.fs{padding-left:1.4rem;border-left:1px solid var(--ln);font:400 1.2rem 'Knewave',cursive;color:var(--y)}
+.soc{display:flex;gap:1.4rem;margin-left:auto;font-size:1.3rem;color:#fff}
+.soc a:hover{color:var(--y)}
+.cr{padding-left:1.4rem;border-left:1px solid var(--ln)}
+/* sticky dock */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;gap:1.1rem;padding:.55rem 1.25rem;background:rgba(10,10,10,.96);border-top:1px solid var(--ln);backdrop-filter:blur(8px)}
+.th{width:78px;height:64px;flex:none;object-fit:cover;border-radius:4px}
+.dt{width:170px;flex:none;min-width:0}
+.dt b{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.dt small{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--mu);font-size:.72rem}
+.dock .wave{flex:1;height:34px;margin:0}
+.dock .ring{width:40px;height:40px;font-size:1.1rem;border-width:2.5px}
+.dock .lic{padding:.4rem 1.1rem;font-size:.85rem}
+[data-act=dock]{margin-left:.2rem}
+.dock.min .wave,.dock.min .time,.dock.min .lic,.dock.min [data-act=vol],.dock.min [data-act=shuf],.dock.min [data-act=share]{display:none}
+.dock.min .dt{flex:1}
+.dock.min [data-act=dock] svg{transform:rotate(180deg)}
+#toast{position:fixed;left:50%;bottom:110px;z-index:100;padding:.5rem 1rem;background:var(--y);color:#000;font-weight:700;border-radius:8px;opacity:0;pointer-events:none;transform:translate(-50%,10px);transition:.25s}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){
+.feat{flex-direction:column}.art{width:100%;height:170px}.fbody{padding:1rem}
+.frow{flex-wrap:wrap}.seek{order:9;flex-basis:100%}
+.cards{grid-template-columns:repeat(2,1fr)}
+.lsec,.plans,.strip{grid-template-columns:1fr}
+.strip>div:nth-child(2){display:none}.strip>div+div{border-left:0;border-top:1px solid var(--ln)}}
+@media(max-width:760px){
+.nav{grid-template-columns:1fr auto}.nav nav{grid-column:1/-1;order:3;gap:1.3rem;overflow-x:auto}
+.brand b{letter-spacing:.2em;font-size:.8rem}
+.hero::before{width:100%;opacity:.45}.side{display:none}
+.dock .wave,.dock .time,.dock [data-act=vol],.dock [data-act=shuf],.dock [data-act=share]{display:none}
+.dt{flex:1;width:auto}.th{width:52px;height:46px}.dock .lic{padding:.35rem .8rem}
+.foot{flex-wrap:wrap}.soc{margin-left:0}.cr{padding:0;border:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="M6 5h2v14H6zM9 12l10-7v14z"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM5 5l10 7L5 19z"/></symbol>
+<symbol id="vol" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="shuf" viewBox="0 0 24 24"><path d="M3 7h3c5 0 5 10 10 10h5M3 17h3c1.5 0 2.5-.8 3.5-2M13 8c.8-.7 1.7-1 3-1h5M18 4l3 3-3 3M18 14l3 3-3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.6l6.8-4M8.6 13.4l6.8 4" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 7 9-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="srch" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="arr" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="dwn" viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="up" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="yt" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.6 7.2a2.5 2.5 0 00-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 002.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 001.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 001.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3z"/></symbol>
+<symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3"/></symbol>
+<symbol id="tgm" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.5 4.2L2.8 11.4c-.9.4-.9 1.2 0 1.5l4.7 1.5 1.8 5.6c.2.6.9.8 1.3.4l2.6-2.4 4.9 3.6c.8.5 1.5.2 1.7-.8l3.3-15.6c.3-1.2-.4-1.7-1.6-1.2zM8.5 14l9.4-5.9c.3-.2.6 0 .3.2l-7.8 7z"/></symbol>
+</svg>
+
+<div class="hero">
+  <header class="nav">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="LB logo"><b>ILLMATICBEATS</b></a>
+    <nav><a href="#collection">Beats</a><a href="#licensing">Licensing</a><a href="#story" data-reveal>About</a><a href="#faqs" data-reveal>FAQ</a><a href="#contact">Contact</a></nav>
+    <a class="pill" href="#contact">Get in Touch <svg class="i"><use href="#mail"/></svg></a>
+  </header>
+  <div class="hcopy">
+    <h1>ILLMATIC<br>BEATS</h1>
+    <div class="sig">HEAR ME OUT.</div>
+    <p>Premium instrumentals for artists, creators and visionaries.<br>Hip-hop. Trap. R&amp;B. Produced with purpose.</p>
+    <div class="cta"><a class="btn y" href="#collection"><svg class="i"><use href="#play"/></svg>Explore Beats</a><a class="btn o" href="#contact">Learn More <svg class="i"><use href="#dwn"/></svg></a></div>
+  </div>
+  <div class="side">ORIGINAL<br>INSTRUMENTALS.<br>INSTANT LICENSING.</div>
+</div>
+
+<section class="feat" id="player" aria-label="Featured beat">
+  <div class="art"><img class="fart" alt=""><span class="ftag">FEATURED BEAT</span></div>
+  <div class="fbody">
+    <h3 class="ftitle"></h3><div class="muted fmeta"></div>
+    <div class="wave" data-n="150" aria-hidden="true"></div>
+    <div class="frow">
+      <button class="ring tg" data-act="tg" aria-label="Play or pause"><svg class="i"><use href="#play"/></svg></button>
+      <button class="ctl" data-act="prev" aria-label="Previous beat"><svg class="i"><use href="#prev"/></svg></button>
+      <button class="ctl" data-act="next" aria-label="Next beat"><svg class="i"><use href="#next"/></svg></button>
+      <button class="ctl" data-act="vol" aria-label="Mute"><svg class="i"><use href="#vol"/></svg></button>
+      <input class="seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+      <span class="time">0:00 / 0:00</span><i class="sep"></i>
+      <button class="ctl" data-act="shuf" aria-label="Shuffle"><svg class="i"><use href="#shuf"/></svg></button>
+      <button class="ctl" data-act="share" aria-label="Share"><svg class="i"><use href="#share"/></svg></button>
+      <a class="lic" href="#licensing">Licensing</a>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section class="col" id="collection">
+    <div class="chead"><h2>The Collection</h2>
+      <div class="filters">
+        <label class="search"><svg class="i"><use href="#srch"/></svg><input id="q" type="search" placeholder="Search beats..."></label>
+        <select id="fg" aria-label="Genre"><option value="">All Genres</option></select>
+        <select id="fb" aria-label="BPM"><option value="">All BPM</option><option value="60-90">60-90 BPM</option><option value="91-110">91-110 BPM</option><option value="111-130">111-130 BPM</option><option value="131-220">131+ BPM</option></select>
+        <select id="fk" aria-label="Key"><option value="">All Keys</option></select>
+      </div>
+    </div>
+    <div class="cards" id="list"></div>
+  </section>
+
+  <section class="lsec" id="licensing"><!-- EDIT: prices, terms and email are placeholders. -->
+    <div><h2>Licensing</h2><p>Choose the right licence for your project. Simple. Transparent. Instant.</p><a class="btn o" href="#licensing">View All Options <svg class="i"><use href="#arr"/></svg></a></div>
+    <div class="plans">
+      <div class="plan"><small>Non-Exclusive Lease</small><span class="pr">$29</span><ul><li>MP3 + WAV</li><li>Online Use</li><li>Up to 5,000 Streams</li></ul><a class="btn y sm" href="mailto:hello@illmaticbeats.com?subject=Non-Exclusive%20Lease">Enquire Now</a></div>
+      <div class="plan"><small>Exclusive Rights</small><span class="pr">$299</span><ul><li>Full Ownership</li><li>Unlimited Use</li><li>Remove from Store</li></ul><a class="btn y sm" href="mailto:hello@illmaticbeats.com?subject=Exclusive%20Rights">Enquire Now</a></div>
+      <div class="plan"><small>Custom Licensing</small><span class="pr">Contact Us</span><p class="pd">Tailored solutions for unique projects.</p><a class="btn y sm" href="#contact">Get in Touch</a></div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div id="about"><h3 class="sh">About ILLMATIC BEATS</h3>A producer's journey, defined by sound. ILLMATIC BEATS creates timeless instrumentals for the next generation.<br><a class="lk" href="#story" data-reveal>Discover the Story <svg class="i"><use href="#arr"/></svg></a></div>
+    <div class="lg"><img src="img/logo-large.png" alt="LB"></div>
+    <div id="faq"><h3 class="sh">Frequently Asked Questions</h3>Find answers to common questions about licensing, delivery, and more.<br><a class="lk" href="#faqs" data-reveal>View FAQ <svg class="i"><use href="#arr"/></svg></a></div>
+    <div id="contact"><h3 class="sh">Contact</h3>Have a question? Let's talk.<br><a class="lk" href="mailto:hello@illmaticbeats.com"><svg class="i"><use href="#mail"/></svg>hello@illmaticbeats.com</a></div>
+  </div>
+
+  <section class="reveal" id="story" hidden><h2>The Story</h2><p style="margin-top:.8rem">ILLMATIC BEATS is a producer making hip-hop, trap and R&amp;B instrumentals for artists who want a sound of their own. Every beat here is original and available to license.</p><p>Heard something you like? Pick a license above, or email me about custom work.</p></section>
+  <section class="reveal" id="faqs" hidden><h2 style="margin-bottom:.8rem">FAQ</h2>
+    <details><summary>How do I receive my files?</summary><p>After payment is confirmed, your files are sent to your email.</p></details>
+    <details><summary>Do I need to credit the producer?</summary><p>Yes. Credit "Prod. by ILLMATIC BEATS" on every release.</p></details>
+    <details><summary>What happens when a beat is sold exclusively?</summary><p>It is removed from the store and no further licenses are sold.</p></details>
+    <details><summary>Can I get something custom made?</summary><p>Yes. Get in touch with your idea and reference tracks.</p></details>
+  </section>
+
+  <footer class="foot"><span class="fb">ILLMATICBEATS</span><span class="fs">HEAR ME OUT.</span>
+    <div class="soc"><a href="#" aria-label="YouTube"><svg class="i"><use href="#yt"/></svg></a><a href="#" aria-label="Instagram"><svg class="i"><use href="#ig"/></svg></a><a href="#" aria-label="Telegram"><svg class="i"><use href="#tgm"/></svg></a></div>
+    <span class="cr">&copy; <span id="yr"></span> ILLMATIC BEATS. All rights reserved.</span></footer>
+</main>
+
+<div class="dock">
+  <img class="th fart" alt="">
+  <div class="dt"><b class="ftitle"></b><small class="fmeta"></small></div>
+  <button class="ctl" data-act="prev" aria-label="Previous beat"><svg class="i"><use href="#prev"/></svg></button>
+  <button class="ring tg" data-act="tg" aria-label="Play or pause"><svg class="i"><use href="#play"/></svg></button>
+  <button class="ctl" data-act="next" aria-label="Next beat"><svg class="i"><use href="#next"/></svg></button>
+  <div class="wave" data-n="90" aria-hidden="true"></div>
+  <span class="time">0:00 / 0:00</span>
+  <button class="ctl" data-act="vol" aria-label="Mute"><svg class="i"><use href="#vol"/></svg></button>
+  <button class="ctl" data-act="shuf" aria-label="Shuffle"><svg class="i"><use href="#shuf"/></svg></button>
+  <button class="ctl" data-act="share" aria-label="Share"><svg class="i"><use href="#share"/></svg></button>
+  <a class="lic" href="#licensing">Licensing</a>
+  <button class="ctl" data-act="dock" aria-label="Collapse or expand player"><svg class="i"><use href="#up"/></svg></button>
+</div>
+<audio id="a" preload="metadata"></audio>
+<div id="toast" role="status"></div>
+
+<script>
+// EDIT: one entry per beat. "cover" is the card image, "featured" (optional) is the big player image, "src" is the audio file.
+const tracks=[
+ {title:"Prada",genre:"Hip-Hop",bpm:92,key:"F Minor",cover:"img/cover-prada.jpg",src:"audio/prada.mp3"},
+ {title:"Apex",genre:"Hip-Hop",bpm:140,key:"A Minor",cover:"img/cover-apex.jpg",featured:"img/featured.jpg",src:"audio/apex.mp3"},
+ {title:"Till The End",genre:"R&B",bpm:105,key:"D Minor",cover:"img/cover-till-the-end.jpg",src:"audio/till-the-end.mp3"},
+ {title:"Midnight",genre:"Trap",bpm:128,key:"C# Minor",cover:"img/cover-midnight.jpg",src:"audio/midnight.mp3"}
+];
+const FEATURED=1; // index of the beat shown in the big player
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],a=$('#a');
+let i=FEATURED,shuf=false;
+const fmt=s=>isFinite(s)&&s>0?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00';
+const pct=()=>a.duration?a.currentTime/a.duration:0;
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),2600)}
+function bars(el,n,seed){let s=seed,h='';for(let k=0;k<n;k++){s=(s*9301+49297)%233280;const r=s/233280,e=.3+.7*Math.pow(Math.sin(Math.PI*(k+.5)/n),.5);h+=`<i style="height:${Math.max(10,Math.round(e*(30+70*r)))}%"></i>`}el.innerHTML=h}
+function prog(){const p=pct(),t=`${fmt(a.currentTime)} / ${fmt(a.duration)}`;
+ $$('.time').forEach(e=>e.textContent=t);$$('.seek').forEach(e=>e.value=p*1000);
+ $$('.wave').forEach(w=>{const k=Math.round(p*w.children.length);[...w.children].forEach((b,n)=>b.classList.toggle('p',n<k))});
+ const c=$('.card.on');if(c)c.style.setProperty('--p',p)}
+function ui(){const pl=!a.paused;document.body.classList.toggle('playing',pl);
+ $$('.tg use').forEach(u=>u.setAttribute('href',pl?'#pause':'#play'));
+ $$('.card').forEach(c=>{const on=+c.dataset.n===i;c.classList.toggle('on',on);c.style.setProperty('--p',on?pct():0);c.querySelector('use').setAttribute('href',on&&pl?'#pause':'#play')})}
+function load(n,play){i=(n+tracks.length)%tracks.length;const t=tracks[i];a.src=t.src;
+ $$('.ftitle').forEach(e=>e.textContent=t.title);
+ $$('.fmeta').forEach(e=>e.textContent=`${t.genre} \u2022 ${t.bpm} BPM \u2022 ${t.key}`);
+ $$('.fart').forEach(e=>e.src=t.featured||t.cover);
+ const seed=[...t.title].reduce((x,c)=>(x*31+c.charCodeAt(0))%233280,7);
+ $$('.wave').forEach(w=>bars(w,+w.dataset.n,seed));prog();ui();if(play)a.play().catch(()=>{})}
+function next(p){let n=i+1;if(shuf&&tracks.length>1)do{n=Math.floor(Math.random()*tracks.length)}while(n===i);load(n,p)}
+function share(){const u=location.href.split('#')[0];try{if(navigator.share)navigator.share({title:'ILLMATIC BEATS',url:u}).catch(()=>{});else navigator.clipboard.writeText(u).then(()=>toast('Link copied'))}catch(e){toast(u)}}
+function render(){const q=$('#q').value.toLowerCase(),g=$('#fg').value,k=$('#fk').value,[lo,hi]=$('#fb').value?$('#fb').value.split('-').map(Number):[0,999];
+ const h=tracks.map((t,n)=>[t,n]).filter(([t])=>(!q||(t.title+' '+t.genre+' '+t.key).toLowerCase().includes(q))&&(!g||t.genre===g)&&(!k||t.key===k)&&t.bpm>=lo&&t.bpm<=hi)
+ .map(([t,n])=>`<article class="card" data-n="${n}"><img src="${t.cover}" alt="" onerror="this.remove()"><div class="ci"><b>${t.title}</b><span>${t.genre}</span><span>${t.bpm} BPM \u2022 ${t.key}</span></div><span class="cp"><svg class="i"><use href="#play"/></svg></span><i class="cb"><u></u></i></article>`).join('');
+ $('#list').innerHTML=h||'<p class="empty">No beats match your search.</p>';ui()}
+document.addEventListener('click',e=>{
+ const w=e.target.closest('.wave');if(w&&a.duration){const r=w.getBoundingClientRect();a.currentTime=(e.clientX-r.left)/r.width*a.duration;return}
+ const c=e.target.closest('.card');if(c){const n=+c.dataset.n;n===i?(a.paused?a.play().catch(()=>{}):a.pause()):load(n,true);return}
+ const b=e.target.closest('[data-act]');if(!b)return;const k=b.dataset.act;
+ if(k==='tg')a.paused?a.play().catch(()=>{}):a.pause();
+ else if(k==='prev')load(i-1,!a.paused);
+ else if(k==='next')next(!a.paused);
+ else if(k==='vol'){a.muted=!a.muted;$$('[data-act=vol]').forEach(x=>x.classList.toggle('off',a.muted))}
+ else if(k==='shuf'){shuf=!shuf;$$('[data-act=shuf]').forEach(x=>x.classList.toggle('on',shuf))}
+ else if(k==='share')share();
+ else if(k==='dock')$('.dock').classList.toggle('min')});
+$$('.seek').forEach(s=>s.oninput=()=>{if(a.duration)a.currentTime=s.value/1000*a.duration});
+$$('[data-reveal]').forEach(l=>l.addEventListener('click',()=>{$(l.getAttribute('href')).hidden=false}));
+['#q','#fg','#fb','#fk'].forEach(s=>$(s).addEventListener('input',render));
+a.onplay=a.onpause=ui;a.ontimeupdate=a.onloadedmetadata=prog;a.onended=()=>next(true);
+a.onerror=()=>toast(`Couldn't load ${tracks[i].src}. Check the file name and folder.`);
+[...new Set(tracks.map(t=>t.genre))].forEach(g=>$('#fg').add(new Option(g,g)));
+[...new Set(tracks.map(t=>t.key))].forEach(k=>$('#fk').add(new Option(k,k)));
+$('#yr').textContent=new Date().getFullYear();a.volume=.9;
+render();load(FEATURED,false);
+</script>
+</body>
+</html>
